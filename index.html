@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Realización Audiovisual - Semiótica de Películas de Marca y Convergencia</title>
+  <meta name="description" content="Una plataforma interactiva para explorar la semiótica de Greimas, el Viaje del Héroe y el análisis de películas de marca y divulgación científica.">
+  
+  <!-- Google Fonts: Outfit & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Background Glows -->
+  <div class="glow-orb orb-1"></div>
+  <div class="glow-orb orb-2"></div>
+
+  <div class="app-container">
+    <!-- Header / Banner -->
+    <header class="app-header">
+      <div class="logo-area">
+        <span class="logo-icon">🪐</span>
+        <div>
+          <h1 id="app-title">Realización Audiovisual</h1>
+          <p class="subtitle" id="app-subtitle">Semiótica y Convergencia de Medios</p>
+          <p class="professor-tag">Creado por el Prof. Miguelangel Tisera</p>
+        </div>
+      </div>
+      <div class="notebook-badge" id="notebook-badge">
+        <span class="badge-dot"></span>
+        <span id="notebook-info">Cargando cuaderno...</span>
+      </div>
+    </header>
+
+    <!-- Main Navigation Tabs -->
+    <nav class="tab-nav">
+      <button class="nav-btn active" data-tab="home" id="btn-tab-home">
+        <span class="btn-icon">🏠</span> Inicio
+      </button>
+      <button class="nav-btn" data-tab="movies" id="btn-tab-movies">
+        <span class="btn-icon">👤</span> Método Seger
+      </button>
+      <button class="nav-btn" data-tab="glossary" id="btn-tab-glossary">
+        <span class="btn-icon">📖</span> Glosario Narrativo
+      </button>
+      <button class="nav-btn" data-tab="science" id="btn-tab-science">
+        <span class="btn-icon">🎥</span> Narrativa Visual
+      </button>
+      <button class="nav-btn" data-tab="quiz" id="btn-tab-quiz">
+        <span class="btn-icon">🎮</span> Quiz de Realización
+      </button>
+    </nav>
+
+    <!-- Content Area -->
+    <main class="content-viewport">
+      
+      <!-- TAB: HOME -->
+      <section id="tab-home" class="tab-content active">
+        <div class="hero-card">
+          <h2>Exploración de la Arquitectura de Personajes</h2>
+          <p>
+            Bienvenido al centro de análisis y diseño de historias de <strong>Realización Audiovisual</strong>. Aquí procesamos los conocimientos del cuaderno de investigación sobre el <strong>Método Seger</strong> y el lenguaje cinematográfico para comprender la construcción de personajes tridimensionales y su traducción visual.
+          </p>
+        </div>
+
+        <h3 class="section-title">Temas Clave de Investigación</h3>
+        <div class="grid-container" id="topics-grid">
+          <!-- Rendered dynamically from data.js -->
+        </div>
+      </section>
+
+      <!-- TAB: MOVIES -->
+      <section id="tab-movies" class="tab-content">
+        <div class="section-intro">
+          <h2>Casos y Ejemplos de Estudio</h2>
+          <p>Aplicación de la arquitectura de personajes y narrativa visual a través de géneros, recursos dramáticos y metáforas.</p>
+        </div>
+        
+        <div class="movies-container" id="movies-list">
+          <!-- Rendered dynamically from data.js -->
+        </div>
+      </section>
+
+      <!-- TAB: GLOSSARY -->
+      <section id="tab-glossary" class="tab-content">
+        <div class="section-intro">
+          <h2>Glosario Narrativo</h2>
+          <p>Conceptos clave del Método Seger de diseño de personajes y términos del lenguaje cinematográfico.</p>
+        </div>
+
+        <div class="search-bar-container">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="glossary-search" placeholder="Buscar término o concepto..." aria-label="Buscar términos del glosario">
+        </div>
+
+        <div class="glossary-grid" id="glossary-list">
+          <!-- Rendered dynamically from data.js -->
+        </div>
+      </section>
+
+      <!-- TAB: SCIENCE -->
+      <section id="tab-science" class="tab-content">
+        <div class="section-intro">
+          <h2>Narrativa Visual y Cinematografía</h2>
+          <p>La traducción del subtexto psicológico y emocional de los personajes a través del lenguaje de la luz, el color y la cámara.</p>
+        </div>
+
+        <div class="science-layout">
+          <!-- Camera psychology card -->
+          <div class="science-card">
+            <div class="science-card-header">
+              <span class="sc-icon">🎥</span>
+              <h3>Psicología de la Cámara y Encuadre</h3>
+            </div>
+            <p>Cómo la cámara define la jerarquía de poder y la vulnerabilidad en el plano:</p>
+            <div class="stages-timeline">
+              <div class="timeline-item">
+                <span class="tl-number">🎥</span>
+                <div>
+                  <h4>Ángulo Picado</h4>
+                  <p>La cámara se sitúa por encima del personaje, denotando vulnerabilidad, debilidad o sometimiento frente a las circunstancias.</p>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <span class="tl-number">📐</span>
+                <div>
+                  <h4>Ángulo Contrapicado</h4>
+                  <p>La cámara mira al personaje desde abajo, otorgándole una sensación visual de autoridad, poder, heroísmo o amenaza.</p>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <span class="tl-number">🖼️</span>
+                <div>
+                  <h4>Jerarquía y Composición</h4>
+                  <p>El uso de la Regla de Tercios y la disposición espacial de los actores deciden quién tiene el control del relato en cada escena.</p>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <span class="tl-number">⏱️</span>
+                <div>
+                  <h4>Ritmo de Montaje (Pacing)</h4>
+                  <p>Edición de cortes dinámicos para escenas de alta tensión o planos largos para la reflexión psicológica íntima.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Color and Lighting card -->
+          <div class="science-card">
+            <div class="science-card-header">
+              <span class="sc-icon">🎨</span>
+              <h3>Luz y Color como Subtexto</h3>
+            </div>
+            <p>La atmósfera visual comunica al subconsciente del espectador el estado mental de los personajes:</p>
+            
+            <div class="abt-blocks">
+              <div class="abt-block block-and">
+                <strong>CLAVE ALTA (High-key)</strong>
+                <span>Luz brillante y sombras suaves que connotan optimismo, energía, seguridad y claridad.</span>
+              </div>
+              <div class="abt-block block-but">
+                <strong>CLAVE BAJA (Low-key)</strong>
+                <span>Claroscuro dramático y sombras densas que sugieren misterio, peligro, duda moral o el arquetipo de la Sombra.</span>
+              </div>
+              <div class="abt-block block-therefore">
+                <strong>COLOR DE ARCO</strong>
+                <span>Transición cromática (ej. del blanco y negro al color) para manifestar el cambio interno de los personajes.</span>
+              </div>
+            </div>
+
+            <div class="abt-example">
+              <strong>El Rugido del Mar (Leibniz) en Pantalla:</strong>
+              <p>
+                El tema de una película nunca se enuncia de forma explícita. Se construye sumando <strong>pequeñas sensaciones</strong>: un gesto involuntario en la sombra, un plano picado y la irrupción sutil de un color de acento.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB: QUIZ -->
+      <section id="tab-quiz" class="tab-content">
+        <div class="quiz-welcome-panel" id="quiz-start-panel">
+          <span class="quiz-giant-emoji">🏆</span>
+          <h2>Quiz de Realización Audiovisual</h2>
+          <p>
+            Pon a prueba tu conocimiento sobre la arquitectura tridimensional de personajes, la columna vertebral (Spine) del guion, los niveles de conflicto y la psicología visual de la cámara y de la luz según el Método Seger.
+          </p>
+          <div class="quiz-info-row">
+            <span>⏱️ Sin límite de tiempo</span>
+            <span>📝 10 preguntas</span>
+            <span>🎯 80% para aprobar</span>
+          </div>
+          <button class="primary-btn" id="start-quiz-btn">Comenzar Desafío</button>
+        </div>
+
+        <div class="quiz-game-panel hidden" id="quiz-play-panel">
+          <div class="quiz-header">
+            <div class="quiz-progress-text">Pregunta <span id="current-q-num">1</span> de 10</div>
+            <div class="quiz-progress-container">
+              <div class="quiz-progress-bar" id="quiz-progress-bar" style="width: 10%;"></div>
+            </div>
+          </div>
+
+          <div class="quiz-question-container">
+            <h3 id="quiz-question-text">¿Pregunta?</h3>
+            <div class="options-list" id="quiz-options-list">
+              <!-- Rendered dynamically from app.js -->
+            </div>
+          </div>
+
+          <div class="quiz-feedback hidden" id="quiz-feedback-box">
+            <div class="feedback-indicator">
+              <span id="feedback-icon">✔️</span>
+              <span id="feedback-title">¡Correcto!</span>
+            </div>
+            <p id="feedback-text">Explicación amplia de la respuesta...</p>
+            <button class="primary-btn" id="next-question-btn">Siguiente Pregunta</button>
+          </div>
+        </div>
+
+        <div class="quiz-results-panel hidden" id="quiz-results-panel">
+          <span class="quiz-giant-emoji" id="results-emoji">🎉</span>
+          <h2 id="results-title">¡Desafío Completado!</h2>
+          <p class="results-score-text">Obtuviste <strong id="results-score">8/10</strong> respuestas correctas</p>
+          <div class="results-badge" id="results-badge">Aprobado</div>
+          <p class="results-summary-text" id="results-summary-text">¡Excelente! Demuestras un dominio sólido de la semiótica de marca y los modelos actanciales del relato.</p>
+          <button class="secondary-btn" id="restart-quiz-btn">Intentar de Nuevo</button>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="app-footer">
+      <p>Realización Audiovisual © 2026 | Desarrollado con Google NotebookLM MCP y Automatización de Sistemas</p>
+    </footer>
+  </div>
+
+  <!-- JavaScript Modules -->
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
